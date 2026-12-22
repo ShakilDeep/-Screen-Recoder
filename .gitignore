@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+
+# Build output
+out/
+dist/
+build/
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Native build artifacts
+src/native/**/build/
+*.node
+*.obj
+
+# Bundled binaries (added at package time, not committed)
+resources/ffmpeg/*.exe
+resources/native/*.exe
+
+# Local media, recordings, and runtime data
+recordings/
+*.mp4
+*.mkv
+*.webm
+*.mp3
+*.wav
+*.png.rec
+
+# Local verification harnesses and scratch (not committed)
+tmp/
+
+# Stray local SQLite artifacts from ad-hoc probes
+_*.db-shm
+_*.db-wal
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.*
+
+# Local planning and documentation (not committed)
+/Detail/
+/docs/
+/IMPLEMENTATION_STATUS.md

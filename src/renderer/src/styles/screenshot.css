@@ -1,0 +1,82 @@
+/* Screenshot page: the mode/format/destination bar, capture actions and the
+   result preview. Reads only design tokens so light and dark stay in sync. */
+.shotbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin: 14px 0 18px;
+}
+
+.shotbar__modes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.shotbar__format,
+.shotbar__format select {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--text-dim);
+}
+
+.shotbar__format select {
+  padding: 6px 8px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface-2);
+  color: var(--text);
+}
+
+.shotactions {
+  display: flex;
+  gap: 10px;
+  margin: 16px 0;
+}
+
+.shotpreview {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+}
+
+.shotpreview--error {
+  color: #e5484d;
+}
+
+.shotpreview--copied {
+  color: var(--text);
+  align-items: center;
+}
+
+.shotpreview__img {
+  width: 240px;
+  max-height: 160px;
+  object-fit: contain;
+  border-radius: 6px;
+  background: #000;
+}
+
+.shotpreview__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.shotpreview__name {
+  font-size: 14px;
+  word-break: break-all;
+}
+
+.shotpreview__sub {
+  font-size: 12px;
+  color: var(--text-dim);
+}

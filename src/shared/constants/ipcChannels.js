@@ -1,0 +1,52 @@
+/**
+ * Canonical IPC channel names and contract version shared by the main process
+ * and preload. Channels are version-prefixed so incompatible contracts never
+ * collide across releases. This is the single source of truth for channel ids.
+ */
+export const CONTRACT_VERSION = '1.0.0';
+
+export const CHANNELS = Object.freeze({
+  PING: 'v1:system:ping',
+  APP_INFO: 'v1:app:getInfo',
+  SETTINGS_GET_ALL: 'v1:settings:getAll',
+  SETTINGS_GET: 'v1:settings:get',
+  SETTINGS_SET: 'v1:settings:set',
+  SETTINGS_CHOOSE_DIR: 'v1:settings:chooseSaveDir',
+  SETTINGS_RESET: 'v1:settings:reset',
+  SYSTEM_ENCODERS: 'v1:system:encoders',
+  AUDIO_LIST_DEVICES: 'v1:audio:listDevices',
+  AUDIO_RENDER_ENDPOINTS: 'v1:audio:renderEndpoints',
+  CAMERA_LIST_DEVICES: 'v1:camera:listDevices',
+  CAPTURE_LIST_SOURCES: 'v1:capture:listSources',
+  CAPTURE_SELECT_REGION: 'v1:capture:selectRegion',
+  CAPTURE_REGION_RESULT: 'v1:capture:regionResult',
+  RECORDING_PREPARE: 'v1:recording:prepare',
+  RECORDING_STARTED: 'v1:recording:started',
+  RECORDING_CHUNK: 'v1:recording:chunk',
+  RECORDING_PAUSE: 'v1:recording:pause',
+  RECORDING_RESUME: 'v1:recording:resume',
+  RECORDING_STOP: 'v1:recording:stop',
+  RECORDING_FINALIZE: 'v1:recording:finalize',
+  RECORDING_CANCEL: 'v1:recording:cancel',
+  RECORDING_ACTION: 'v1:recording:action',
+  RECORDING_ABANDON: 'v1:recording:abandon',
+  RECORDING_STATUS: 'v1:recording:status',
+  RECORDING_EVENT: 'v1:recording:event',
+  LIBRARY_LIST: 'v1:library:list',
+  LIBRARY_ITEMS: 'v1:library:items',
+  LIBRARY_RENAME: 'v1:library:rename',
+  LIBRARY_DELETE: 'v1:library:delete',
+  LIBRARY_REVEAL: 'v1:library:reveal',
+  LIBRARY_RECOVERABLE: 'v1:library:recoverable',
+  LIBRARY_RECOVER: 'v1:library:recover',
+  LIBRARY_DISCARD: 'v1:library:discard',
+  SCREENSHOT_CAPTURE: 'v1:screenshot:capture',
+  EXPORT_PROBE: 'v1:export:probe',
+  EXPORT_PICK_SOURCES: 'v1:export:pickSources',
+  EXPORT_PICK_DEST: 'v1:export:pickDest',
+  EXPORT_START: 'v1:export:start',
+  EXPORT_LIST: 'v1:export:list',
+  EXPORT_CANCEL: 'v1:export:cancel',
+  EXPORT_CLEAR: 'v1:export:clear',
+  EXPORT_EVENT: 'v1:export:event',
+});

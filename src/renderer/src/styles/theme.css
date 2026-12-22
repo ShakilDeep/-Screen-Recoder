@@ -1,0 +1,29 @@
+/* Design tokens for Shakil Screen Recoder. Light defaults on :root, dark
+   overrides under [data-theme='dark']. Components read only these variables so
+   both themes stay consistent and swappable. */
+:root {
+  --radius: 12px;
+  --radius-sm: 8px;
+  --accent: #2b6fff;
+  --accent-ink: #ffffff;
+  --bg: #eef3fb;
+  --surface: #ffffff;
+  --surface-2: #f4f7fc;
+  --sidebar: #ffffff;
+  --text: #1a1f29;
+  --text-dim: #5c6677;
+  --border: #e4e9f2;
+  --shadow: 0 1px 2px rgba(20, 30, 50, 0.06), 0 8px 24px rgba(20, 30, 50, 0.06);
+}
+
+[data-theme='dark'] {
+  --accent: #4b86ff;
+  --bg: #0f1115;
+  --surface: #171a21;
+  --surface-2: #1d222b;
+  --sidebar: #141821;
+  --text: #e8edf4;
+  --text-dim: #9aa6b8;
+  --border: #262c38;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 10px 30px rgba(0, 0, 0, 0.35);
+}

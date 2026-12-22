@@ -1,0 +1,75 @@
+/* Home dashboard: hero header and the capture-mode card grids. Three large
+   cards and four smaller action cards, matching the product design. */
+.home__hero {
+  margin-bottom: 20px;
+}
+
+.home__hero h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.home__hero p {
+  margin: 6px 0 0;
+  color: var(--text-dim);
+}
+
+.home__grid {
+  display: grid;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.home__grid--large {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.home__grid--small {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  padding: 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  text-align: left;
+  transition:
+    transform 0.12s ease,
+    border-color 0.12s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+}
+
+.card--large {
+  min-height: 150px;
+}
+
+.card__icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: var(--surface-2);
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+.card__title {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.card__subtitle {
+  font-size: 13px;
+  color: var(--text-dim);
+}

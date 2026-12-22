@@ -1,0 +1,57 @@
+# electron-builder configuration — Shakil Screen Recoder.
+# Packages the electron-vite `out/` bundle into a Windows x64 NSIS installer.
+# User data in app.getPath('userData') is preserved on uninstall (spec §13).
+appId: com.shakil.screenrecoder
+productName: Shakil Screen Recoder
+copyright: Copyright © 2026 Shakil
+artifactName: ${productName}-${version}-setup.${ext}
+
+directories:
+  buildResources: resources/icons
+  output: dist
+
+# Exclusion-only list: the default `**/*` include ships `out/`, package.json and
+# production node_modules (dev deps are auto-excluded); these drop sources + docs.
+files:
+  - '!**/.vscode/*'
+  - '!src/*'
+  - '!electron.vite.config.{js,ts,mjs,cjs}'
+  - '!electron-builder.yml'
+  - '!eslint.config.js'
+  - '!{.prettierrc.json,.prettierignore,.gitignore}'
+  - '!{.env,.env.*}'
+  - '!**/*.{db,db-shm,db-wal}'
+  - '!{resources,LICENSES}{,/**/*}'
+  - '!dist{,/**/*}'
+  - '!{Detail,docs,tests,UI}/*'
+  - '!{README.md,CLAUDE.md,IMPLEMENTATION_STATUS.md}'
+
+# Bundle an FFmpeg build (added under resources/ffmpeg at package time) next to the app.
+extraResources:
+  - from: LICENSES
+    to: LICENSES
+  - from: resources/ffmpeg
+    to: ffmpeg
+    filter:
+      - '**/*'
+  - from: resources/native
+    to: native
+    filter:
+      - '**/*'
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowElevation: true
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: ${productName}
+  uninstallDisplayName: ${productName} ${version}
+  deleteAppDataOnUninstall: false

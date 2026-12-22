@@ -1,0 +1,16 @@
+/* Style entry point. Imports the token layer first, then base and feature
+   styles, so cascade order is deterministic. Imported once from main.jsx. */
+@import './theme.css';
+@import './global.css';
+@import './shell.css';
+@import './topbar.css';
+@import './home.css';
+@import './pages.css';
+@import './settings.css';
+@import './recording.css';
+@import './audio.css';
+@import './camera.css';
+@import './screenshot.css';
+@import './library.css';
+@import './tools.css';
+@import './overlays.css';

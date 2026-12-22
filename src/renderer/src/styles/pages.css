@@ -1,0 +1,79 @@
+/* Shared styles for the placeholder and about pages: headings, the pending
+   badge, and muted body text. */
+.placeholder,
+.about {
+  max-width: 560px;
+}
+
+.placeholder h2,
+.about h2 {
+  margin: 0 0 8px;
+}
+
+.placeholder__badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  color: var(--text-dim);
+  font-size: 12px;
+}
+
+.placeholder p,
+.about p {
+  color: var(--text-dim);
+  line-height: 1.6;
+}
+
+.about__name {
+  font-weight: 600;
+  color: var(--text);
+  font-size: 16px;
+}
+
+.about__copy {
+  margin-top: 16px;
+  font-size: 12px;
+}
+
+.about__tagline {
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.about__updates {
+  margin: 16px 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.about__status {
+  margin: 0;
+  font-size: 13px;
+}
+
+.about__h {
+  margin: 18px 0 8px;
+}
+
+.about__credits {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-width: 420px;
+}
+
+.about__credits li {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+}
+
+.about__lic {
+  color: var(--text-dim);
+}

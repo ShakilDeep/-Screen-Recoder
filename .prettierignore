@@ -1,0 +1,8 @@
+node_modules/
+out/
+dist/
+build/
+resources/
+LICENSES/
+*.md
+package-lock.json

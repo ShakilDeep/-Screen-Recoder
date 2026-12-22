@@ -1,0 +1,141 @@
+/* Video Tools page: tab bar, export panels, and the live export queue. Reads
+   only design-token variables so it matches light and dark themes. */
+.tools {
+  max-width: 640px;
+}
+
+.tools__tabs {
+  display: flex;
+  gap: 8px;
+  margin: 12px 0 18px;
+  flex-wrap: wrap;
+}
+
+.tools__tabs button {
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  font-size: 13px;
+}
+
+.tools__tabs button.is-active {
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-color: var(--accent);
+}
+
+.tool {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.tool__field {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.tool__field select,
+.tool__field input {
+  padding: 7px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  min-width: 180px;
+}
+
+.tool__source {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tool__files {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--text-dim);
+  font-size: 13px;
+}
+
+.tool__go {
+  align-self: flex-start;
+}
+
+.tool__error,
+.queue__err {
+  color: #d13438;
+  font-size: 13px;
+  margin: 0;
+}
+
+.btn--ghost {
+  background: transparent;
+  color: var(--accent);
+  border: 1px solid var(--border);
+}
+
+.queue {
+  margin-top: 28px;
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+}
+
+.queue__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.queue__list {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.queue__row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.queue__info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+}
+
+.queue__status {
+  text-transform: capitalize;
+  color: var(--text-dim);
+}
+
+.queue__status--completed {
+  color: #107c10;
+}
+
+.queue__status--failed {
+  color: #d13438;
+}
+
+.queue__bar {
+  height: 6px;
+  border-radius: 3px;
+  background: var(--border);
+  overflow: hidden;
+}
+
+.queue__bar span {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+  transition: width 0.2s ease;
+}

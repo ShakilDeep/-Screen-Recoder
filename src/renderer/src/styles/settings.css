@@ -1,0 +1,146 @@
+/* Settings page: stacked rows with a label and a control, plus the shared
+   button and the save-path display. */
+.settings {
+  max-width: 820px;
+}
+
+.settings h2 {
+  margin: 0 0 16px;
+}
+
+.settings__layout {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.settings__nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 140px;
+}
+
+.settings__nav button {
+  text-align: left;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text);
+  font-size: 14px;
+}
+
+.settings__nav button.is-active {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.settings__body {
+  flex: 1;
+  min-width: 0;
+}
+
+.settings__footer {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.setsection__note {
+  color: var(--text-dim);
+  font-size: 13px;
+  margin: 0 0 12px;
+}
+
+.setrow__label {
+  display: flex;
+  flex-direction: column;
+}
+
+.setrow__hint {
+  color: var(--text-dim);
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+.setinfo {
+  margin-top: 18px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.setinfo h4 {
+  margin: 0 0 6px;
+  font-size: 13px;
+}
+
+.setinfo p {
+  margin: 2px 0;
+  color: var(--text-dim);
+  font-size: 13px;
+}
+
+.setrow input[type='checkbox'] {
+  width: 18px;
+  height: 18px;
+}
+
+.setrow input[type='text'],
+.setrow input:not([type]) {
+  padding: 7px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  min-width: 220px;
+}
+
+.setrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.setrow label {
+  font-size: 14px;
+}
+
+.setrow__control {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.setrow__path {
+  max-width: 320px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--text-dim);
+  font-size: 13px;
+}
+
+.setrow select {
+  padding: 7px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.btn {
+  padding: 7px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-size: 13px;
+}
+
+.btn:hover {
+  filter: brightness(1.05);
+}
